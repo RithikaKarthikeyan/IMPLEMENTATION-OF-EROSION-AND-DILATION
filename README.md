@@ -67,6 +67,10 @@ Compare the original, eroded, and dilated images.
 ### 1. Original Image
 
 ```python
+
+# Exp-09 - IMPLEMENTATION OF EROSION AND DILATION
+### Designed By : RITHIKA K 
+### Register No : 212225040343
 import cv2
 import matplotlib.pyplot as plt
 
